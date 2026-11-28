@@ -54,4 +54,24 @@ Application deployment and monitoring verified successfully.
 
 ## Author
 Basil Varghese
+## Additional DevOps Implementations
 
+### GitHub Actions
+- Automated CI workflow
+- Python dependency installation
+- Automated application testing
+
+### Docker Hub
+- Published Docker image
+- Image: basil854/devops-flask:v1
+
+### Terraform Modules
+- Reusable AWS Security Group module
+- Input variables and output values
+- Infrastructure provisioning and cleanup
+
+### Alertmanager
+- Integrated with Prometheus
+- Automated Flask failure detection
+- Critical alert generation
+- Alert resolution after application recovery
