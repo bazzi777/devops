@@ -11,12 +11,17 @@ provider "aws" {
   region = "ap-south-1"
 }
 
-resource "aws_security_group" "terraform_sg" {
-  name        = "devops-terraform-sg"
+module "security_group" {
+  source      = "./modules/security-group"
+  sg_name     = "devops-terraform-sg"
   description = "Security group for Terraform demo"
-
-tags = {
-  Name        = "devops-terraform-sg"
-  Environment = "Dev"
+  environment = "Dev"
 }
+
+output "security_group_id" {
+  value = module.security_group.security_group_id
+}
+
+output "security_group_name" {
+  value = module.security_group.security_group_name
 }
