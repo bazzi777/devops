@@ -75,3 +75,31 @@ Basil Varghese
 - Automated Flask failure detection
 - Critical alert generation
 - Alert resolution after application recovery
+## Advanced Infrastructure and Container Monitoring
+
+- Integrated Node Exporter with Prometheus for server-level monitoring.
+- Integrated cAdvisor for Docker container resource monitoring.
+- Configured Grafana dashboards with eight monitoring panels.
+- Monitored server CPU and RAM utilization.
+- Monitored individual container CPU and memory usage.
+- Verified Prometheus scrape targets and metric collection.
+- Exported the Grafana dashboard as a reusable JSON file.
+
+### Monitoring Dashboard Panels
+
+1. Flask Application Health Status
+2. Flask HTTP Request Count
+3. Flask HTTP Request Rate
+4. Flask Average Response Time
+5. Server CPU Usage
+6. Server RAM Usage
+7. Container CPU Usage
+8. Container RAM Usage
+
+### Monitoring Configuration Files
+
+- monitoring/compose.yaml
+- monitoring/prometheus.yml
+- monitoring/alertmanager.yml
+- monitoring/alerts.yml
+- monitoring/grafana-dashboard.json
