@@ -16,6 +16,7 @@ module "security_group" {
   sg_name     = "devops-terraform-sg"
   description = "Security group for Terraform demo"
   environment = "Dev"
+  vpc_id      = aws_vpc.devops.id
 }
 
 output "security_group_id" {
