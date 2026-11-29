@@ -9,3 +9,15 @@ groups:
         annotations:
           summary: "Flask application is down"
           description: "Prometheus cannot scrape the Flask application."
+
+  - name: cpu-alerts
+    interval: 15s
+    rules:
+      - alert: HighCPUUsage
+        expr: 100 - (avg(rate(node_cpu_seconds_total{job="node-exporter",mode="idle"}[1m])) * 100) > 40
+        for: 30s
+        labels:
+          severity: warning
+        annotations:
+          summary: "High server CPU usage"
+          description: "Server CPU usage exceeds 40 percent."
